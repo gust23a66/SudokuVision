@@ -1061,7 +1061,7 @@ class SudokuVisionApp:
         if not self.tesseract_ok:
             messagebox.showerror(
                 "Tesseract não instalado",
-                "Para reconhecer os números automaticamente, instale o Tesseract OCR.\\n\\n"
+                "Para reconhecer os números automaticamente, instale o Tesseract OCR.\n\n"
                 "O link e os passos estão no arquivo README.md. Você ainda pode preencher a grade manualmente."
             )
             return
