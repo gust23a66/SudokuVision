@@ -1,0 +1,18 @@
+test_backtracking_resolve_tabuleiro_conhecido (test_sudoku.SudokuVisionTests.test_backtracking_resolve_tabuleiro_conhecido) ... ok
+test_numero_valido_verifica_linha_coluna_e_bloco (test_sudoku.SudokuVisionTests.test_numero_valido_verifica_linha_coluna_e_bloco) ... ok
+test_ocr_da_imagem_enviada_com_nove_na_terceira_linha (test_sudoku.SudokuVisionTests.test_ocr_da_imagem_enviada_com_nove_na_terceira_linha) ... ok
+test_ocr_foto_de_pagina_com_sudoku_em_perspectiva (test_sudoku.SudokuVisionTests.test_ocr_foto_de_pagina_com_sudoku_em_perspectiva) ... ok
+test_ocr_reconhece_nove_grande_com_pouco_contraste (test_sudoku.SudokuVisionTests.test_ocr_reconhece_nove_grande_com_pouco_contraste) ... ok
+test_ocr_reconhece_sudoku_exemplo_citado_no_readme (test_sudoku.SudokuVisionTests.test_ocr_reconhece_sudoku_exemplo_citado_no_readme)
+Regressão: sudoku_exemplo.png é a primeira imagem sugerida no ... ok
+test_ocr_reconhece_sudoku_real_enviado_pelo_usuario (test_sudoku.SudokuVisionTests.test_ocr_reconhece_sudoku_real_enviado_pelo_usuario)
+Regressão: confere todas as pistas da imagem limpa enviada pelo usuário. ... ok
+test_ordenacao_dos_quatro_cantos (test_sudoku.SudokuVisionTests.test_ordenacao_dos_quatro_cantos) ... ok
+test_retificacao_da_imagem_de_exemplo (test_sudoku.SudokuVisionTests.test_retificacao_da_imagem_de_exemplo) ... ok
+test_validacao_aceita_puzzle_original (test_sudoku.SudokuVisionTests.test_validacao_aceita_puzzle_original) ... ok
+test_validacao_detecta_numero_repetido (test_sudoku.SudokuVisionTests.test_validacao_detecta_numero_repetido) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 42.249s
+
+OK
